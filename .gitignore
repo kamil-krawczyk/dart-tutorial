@@ -1,0 +1,22 @@
+# System
+.DS_Store
+
+# Dart / Pub
+.dart_tool/
+.pub-cache/
+.pub/
+build/
+pubspec.lock
+
+# Kompilacja, debugowanie i profilowanie
+*.dill
+*.exe
+*.dylib
+*.o
+*.dSYM/
+*.trace/
+*.heapsnapshot
+*.perfetto-trace
+
+# Lokalne skrypty ćwiczeniowe w 01-jezyk
+01-jezyk/**/*.dart
